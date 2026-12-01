@@ -16,11 +16,11 @@ Os diagramas representam a estrutura do banco de dados e a organização das cla
 
 ### Diagrama Entidade-Relacionamento (MER/DER)
 
-![alt text](image.png)
+![alt text](der_residuos.png)
 
 ### Diagrama de Classes
 
-![alt text](image-1.png)
+![alt text](mer_der_residuos.png)
 
 ---
 
