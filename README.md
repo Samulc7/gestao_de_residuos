@@ -146,23 +146,23 @@ Os testes abaixo demonstram o funcionamento das rotas e funcionalidades desenvol
 
 **Teste da Rota Inicial:**
 
-(![alt text](testar_rotas.png))
+![Testar Rotas](![alt text](testar_rotas.png))
 
 **Cadastrar Usuário:**
 
-(![alt text](cadastrar_usuario.png))
+![Cadastrar Usuário](![alt text](cadastrar_usuario.png))
 
 **Listar Usuários:**
 
-(![alt text](listar_usuario))
+![Listar Usuários](![alt text](listar_usuario))
 
 **Atualizar Usuário:**
 
-(![alt text](atualizar_usuario.png))
+![Atualizar Usuário](![alt text](atualizar_usuario.png))
 
 **Testar Login:**
 
-(![alt text](testar_login.png))
+![Testar Login](![alt text](testar_login.png))
 
 ---
 
@@ -170,18 +170,18 @@ Os testes abaixo demonstram o funcionamento das rotas e funcionalidades desenvol
 
 **Cadastrar Ocorrência:**
 
-(![alt text](cadastrar_ocorrencia.png))
+![Cadastrar Ocorrência](![alt text](cadastrar_ocorrencia.png))
 
 **Listar Ocorrências:**
 
-(![alt text](listar_ocorrencia.png))
+![Listar Ocorrências](![alt text](listar_ocorrencia.png))
 
 **Atualizar Ocorrência:**
 
-(![alt text](atualizar_ocorrencia.png))
+![Atualizar Ocorrência](![alt text](atualizar_ocorrencia.png))
 
 **Resumo de Ocorrências Tratadas:**
 
-(![alt text](resumir_ocorrencia.png))
+![Resumo de Ocorrências Tratadas](![alt text](resumir_ocorrencia.png))
 
 ---
