@@ -154,7 +154,7 @@ Os testes abaixo demonstram o funcionamento das rotas e funcionalidades desenvol
 
 **Listar Usuários:**
 
-(![alt text](listar_usuario))
+(![alt text](listar_usuario.png))
 
 **Atualizar Usuário:**
 
